@@ -1,6 +1,24 @@
 # Amiga nio-config port
 
-Status: `TODO`
+Status: `DONE`
+
+## Closure review — 2026-12-30
+
+The Workbench port is delivered and merged: `nio-config` PR #1 (`c4a89d0b`),
+with drive guidance and visual polish accepted in PRs #7/#8 (`0b62aa66`,
+`09ec9f1a`). The current [Amiga guide](../repos/nio-config/docs/amiga-config.md)
+documents host/catalogue editing, drive state, persisted mappings, RO/RW
+mount/eject through the standard commands, keys, installation and limits.
+
+Recorded workspace acceptance: `8ffbbbec` passed the WB1.3 host/browse/mount
+and persistent-host tests; `9b85037c` passed `scripts/amiga-tests -k config_nio`
+on wb13/a500-000, wb31/a1200-030 and wb32/a1200-030, including mount-picker
+refusals. These are existing results, not tests rerun for this documentation move.
+
+[Shared media-fit consolidation](../backlog/amiga-shared-media-fit.md) and
+[cross-platform Wi-Fi integration](../backlog/wifi-network-configuration.md)
+remain separate active goals. The original port no longer blocks faster
+backend work. Original scope follows for historical reference.
 
 ## Goal
 

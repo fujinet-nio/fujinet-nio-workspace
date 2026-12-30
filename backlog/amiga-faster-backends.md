@@ -1,6 +1,6 @@
 # Faster Amiga FujiBus backends
 
-Status: `TODO`
+Status: `IN PROGRESS`
 
 Current Zorro implementation path:
 [Amiga Zorro USB bring up](amiga-zorro-usb-bringup.md). This direct checklist

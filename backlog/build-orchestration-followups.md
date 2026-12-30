@@ -1,6 +1,6 @@
 # Build orchestration follow-ups
 
-Status: `TODO`
+Status: `IN PROGRESS`
 
 ## Goal
 
@@ -19,7 +19,7 @@ surface again.
       scripts, CI, and documentation.
 - [ ] Remove aliases that have no remaining callers; retain and document any
       artifact target that is still useful for focused debugging.
-- [ ] Keep default `--list` output limited to platform workflows and common
+- [x] Keep default `--list` output limited to platform workflows and common
       artifacts, with internal/compatibility targets under `--list --all`.
 - [ ] Update `docs/build-orchestration.md` and archive this task when the audit
       and planner are complete.
@@ -29,3 +29,6 @@ surface again.
 Users can inspect a complete build plan without executing it, obsolete aliases
 are removed with no known callers, and the public workflow list remains small
 and documented.
+
+2026-12-30 review: `tools/build/nio_build/cli.py` already separates public
+`--list` from `--list --all`; no non-executing planner is implemented.

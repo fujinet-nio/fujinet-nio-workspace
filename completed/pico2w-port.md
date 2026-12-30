@@ -1,4 +1,29 @@
-# Pico 2 W (RP2350) port of NIO: remaining work
+# Pico 2 W (RP2350) port of NIO
+
+Status: `DONE`
+
+## Closure review — 2026-12-30
+
+The owner confirms the Pico port is done. The backend implementation spec is
+already `status: done`:
+[implementation and recorded tests](../_bmad-output/implementation-artifacts/spec-pico2w-port.md).
+The [owning README's Hardware acceptance](../repos/fujinet-nio/pico2w/README.md#hardware-acceptance)
+records physical USB, Wi-Fi/DNS, TCP/HTTP/HTTPS, LittleFS persistence, TNFS
+read/write and measured memory after a 40 MB TLS soak. Firmware commit
+`ed4992ed` records those results; `9ac7ab27` records a clean-container firmware
+build and passing native Pico tests. These supersede the old skeleton/no-board
+instructions and the README's stale generic “peak unknown” passages.
+
+Measured core stacks: 5.2/16 KiB and 0.4/4 KiB; lwIP/TLS heap 44/128 KiB with
+no failed allocations, newlib arena 88/158 KiB. Those observations close the
+port's measurement task, not every possible stress condition. USB/radio
+reconnect and flash power-loss limits remain documented in the owning README;
+optional features are not port blockers. The outstanding live Linux/Pico soak
+has its own [active task](../backlog/bwc-linux-clients.md). No new hardware
+verification is claimed by this archive move.
+
+The original plan below is historical; do not resume from its old branch or
+replace working backends with the described skeleton.
 
 Goal: run NIO on a Raspberry Pi Pico 2 W (RP2350, Cortex-M33, CYW43439 Wi-Fi, 520 KB SRAM, 4 MB flash)
 by replacing the stubs in the skeleton with real backends.

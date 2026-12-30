@@ -1,5 +1,11 @@
 # NIO Broker Migration
 
+Status: `IN PROGRESS`
+
+Only Stage 5 (an additional backend) remains active. Stages 3 and 4 are accepted
+in `completed/amiga-nio-broker-stage-3.md` and
+`completed/amiga-nio-broker-stage-4.md`; do not replay the earlier migration.
+
 This is the backlog work for the [NIO Broker Architecture](../docs/amiga/nio-broker-architecture.md).
 
 Locked decisions (full text in the architecture): abort is `IOERR_ABORTED` +

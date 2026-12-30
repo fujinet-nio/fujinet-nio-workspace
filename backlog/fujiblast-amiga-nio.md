@@ -1,6 +1,6 @@
 # FujiBlast Amiga NIO port
 
-Status: IN PROGRESS — implementation and verification complete; awaiting user review.
+Status: `IN PROGRESS` — implementation and verification complete; awaiting user review.
 
 ## Goal
 

@@ -1,6 +1,6 @@
 # Commodore 64 on IEC with FujiNet NIO
 
-Status: IN PROGRESS
+Status: `IN PROGRESS`
 
 A C64 boots from FujiNet NIO, runs the config app, and mounts images from TNFS, on the
 same terms as the Atari: no legacy transport, a reserved NIO packet device, and a
@@ -25,14 +25,18 @@ that and public documents. Its media layer is not named in anything here.
 - [x] Real D64s and a real PRG over TNFS UDP, from `tnfs://fujinet.diller.org/`: each loaded
       into the C64 byte for byte, with no timeouts in the firmware log
 
-## In review
+## Merged since the original review
 
-- [ ] `nio-config` (#6): the `c64` target, sharing the Atari app and core, and F5 to run the
+- [x] `nio-config` (#6): the `c64` target, sharing the Atari app and core, and F5 to run the
       demo
-- [ ] `nio-core-apps` (#1): the C64 boot disk, and the FujiNet demo on it, which reads the date
+- [x] `nio-core-apps` (#1): the C64 boot disk, and the FujiNet demo on it, which reads the date
       and time over the NIO channel. The sources are in `apps/platform/c64/fujidemo/`
-- [ ] Workspace (#7): acceptance in VICE (`integration-tests/c64-iec/`), and the `c64` build
+- [x] Workspace (#7): acceptance in VICE (`integration-tests/c64-iec/`), and the `c64` build
       tasks
+
+2026-12-30 reconciliation: merged commits `c3779f0a` (config),
+`637b4136` (core apps), and `ef998100` (workspace). The remaining hardware,
+write/media and recovery work below prevents closing the whole IEC goal.
 
 ## Next
 

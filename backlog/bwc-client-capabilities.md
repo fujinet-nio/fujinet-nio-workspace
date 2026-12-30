@@ -1,5 +1,14 @@
 # SPEC: Client Capability Negotiation (v3 client, pre-release)
 
+Status: `IN PROGRESS`
+
+## Review — 2026-12-30
+
+Registration and 3/5/9-byte decoding are implemented (`e9d00830` in the client),
+but rotation rendering remains deferred; the Amiga client does not request it.
+Keep this goal open rather than treating decoder coverage as visible rotation
+acceptance. See [client documentation](../repos/bounce-world-client-nio/docs/snapshot-interpolation.md).
+
 ## 1. Summary
 
 The server now negotiates per-client capabilities at registration instead of inferring features from version numbers. The unreleased v3 client must send a capabilities bitmask when registering and decode responses accordingly. Clients that register without capabilities get exact legacy behaviour.

@@ -2,6 +2,16 @@
 
 Status: `DONE` - options 1 to 3 implemented and measured: a 256-byte read is 46.5 ms at index 0 (from 55 ms at index 1; 246 ms at 19200 before this work)
 
+## Archive review — 2026-12-30
+
+Already marked DONE: options 1–3 are implemented and measured. Preserve the
+46.5 ms result and its scope; this is not a claim of zero HSIO retries.
+Evidence: [owner latency/report](../repos/fujinet-nio/docs/atari/hsio-report.md).
+The unrelated recovery/emulator observations at the end are retained as
+history and tracked in [HSIO recovery validation](../backlog/atari-hsio-recovery-validation.md).
+Log 024 in the owner report supersedes the old request to collect that counter
+comparison. No performance or hardware tests rerun for this move.
+
 ## Context
 
 A 256-byte native read at high speed (index 1) takes 55 ms, down from 246 ms at 19200. The evidence and

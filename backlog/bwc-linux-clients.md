@@ -1,5 +1,7 @@
 # Bouncy World Linux clients
 
+Status: `IN PROGRESS`
+
 Fix and polish the existing terminal client first, then add a separate graphical
 Linux client. Owner: `repos/bounce-world-client-nio`.
 

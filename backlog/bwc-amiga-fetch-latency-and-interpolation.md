@@ -1,6 +1,6 @@
 # Bouncy World Amiga client: fetch-latency instrumentation and snapshot interpolation
 
-Status: `PARTIALLY COMPLETE` — interpolation is live-validated; the separate
+Status: `IN PROGRESS` — interpolation is live-validated; the separate
 fetch-latency reduction remains open.
 
 ## Goal

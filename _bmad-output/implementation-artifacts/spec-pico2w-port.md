@@ -8,7 +8,7 @@ review_loop_iteration: 1
 context:
   - /home/markf/dev/nio/fujinet-nio-workspace/AGENTS.md
   - /home/markf/dev/nio/fujinet-nio-workspace/docs/agent-test-policy.md
-  - /home/markf/dev/nio/fujinet-nio-workspace/backlog/pico2w-port.md
+  - /home/markf/dev/nio/fujinet-nio-workspace/completed/pico2w-port.md
   - /home/markf/dev/nio/fujinet-nio-workspace/repos/fujinet-nio/AGENTS.md
 ---
 
@@ -18,7 +18,7 @@ context:
 
 Replace the Pico 2 W platform skeleton's backend stubs with working TCP/UDP/DNS,
 USB transport and console, flash storage, and TLS/HTTP implementations, in the
-order and commit boundaries specified by backlog/pico2w-port.md. Keep measurements
+order and commit boundaries specified by completed/pico2w-port.md. Keep measurements
 honest: no hardware has been confirmed attached. Build verification and native
 logic tests are authorized now; physical acceptance and TLS runtime peak memory
 remain explicitly pending hardware.

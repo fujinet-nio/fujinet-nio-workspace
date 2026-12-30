@@ -1,6 +1,27 @@
 # Amiga Bouncy World graphical client
 
-Status: `TODO`
+Status: `DONE`
+
+## Closure review — 2026-12-30
+
+The owner confirms the Amiga graphical client is done. Close the delivered
+port, not every original implementation sketch: live review changed filled
+polygons to line-art outlines on 2026-08-25; the current renderer uses the
+shared authored shape table. **Sound is not implemented** (`src/amiga/sound.c`
+contains empty functions); its original requirement is retained in
+[the sound follow-up](../backlog/bwc-amiga-sound.md). Rotation, fetch latency
+and the newer shared-gallery/soak acceptance stay in their existing backlog items.
+
+Evidence: client commit `cf8191db` introduced the target; `e9d00830` added
+capability negotiation; `8f0fab88` records passing host vector/SDL tests,
+Linux build, Amiga wb31/wb32 builds and gallery inspection. The live seam and
+outline decisions are recorded in
+[the vector story](../_bmad-output/specs/spec-amiga-bounce-world-client/stories/2-vector-shape-fidelity-block-toggle.md).
+Current usage/builds: [client README](../repos/bounce-world-client-nio/README.md#amiga-target).
+This housekeeping review did not rerun product builds or claim new guest tests.
+
+The original checklist below is retained as historical scope, not unfinished
+instructions to restart the port; the sound exception above remains explicit.
 
 ## Goal
 

@@ -3,7 +3,7 @@ id: SPEC-amiga-bounce-world-client
 companions:
   - ../../specs/spec-bwc-client-capabilities/SPEC.md
 sources:
-  - backlog/amiga-bounce-world-client.md
+  - completed/amiga-bounce-world-client.md
 ---
 
 > **Canonical contract.** This SPEC is the complete, preservation-validated contract for what to build, test, and validate.

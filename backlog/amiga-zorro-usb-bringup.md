@@ -1,6 +1,8 @@
 # Amiga Zorro USB bring up
 
-Status: deliverable 1 feasibility accepted for design; deliverable 2 tooling selected and locally verified.
+Status: `IN PROGRESS`
+
+USB feasibility is accepted; integrated A500 layout has reached R6 trial review.
 Direction agreed: 2026-11-06.
 
 2026-11-09 scope decision: the demonstrated USB link, capacity exchange,
@@ -10,10 +12,11 @@ standalone throughput campaign before circuit design. Physical BOOT at power-on
 already exercised application-independent ROM entry with the peer isolated.
 This accepts feasibility, not a finished switch circuit or production layout.
 
-Next: use the hardware repository's
-[tooling guide](../repos/fujinet-nio-hardware/tools/kicad/README.md) and
-[agent instructions](../repos/fujinet-nio-hardware/AGENTS.md), then resolve the
-USB/power circuit and Zorro pin budget. No new BMad workflow.
+Current continuation: follow the hardware repository's
+[R6 STATUS](../repos/fujinet-nio-hardware/amiga/integrated-a500-r6/STATUS.md).
+Both placement/routing trials are reviewed; complete, electrically validated
+routing and physical bus/backend acceptance remain outstanding. The prior USB
+feasibility, power architecture and pin-budget work must not be restarted.
 
 ## Goal and working method
 
